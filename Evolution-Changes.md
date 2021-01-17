@@ -14,7 +14,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Gurdurr &rarr; Conkeldurr__ - Level 42 _or_ level up with Strength
 - __Happiny &rarr; Chansey__ - Level up with Refresh
 - __Haunter &rarr; Gengar__ - Level 38 _or_ level up with Sucker Punch
-- __Kadabra &rarr; Alakazam __ - Level 36
+- __Kadabra &rarr; Alakazam__ - Level 36
 - __Machoke &rarr; Machamp__ - Level 42 _or_ level up with Strength
 - __Magmar &rarr; Magmortar__ - Fire Stone
 - __Magneton &rarr; Magnezone__ - Thunder Stone
@@ -31,7 +31,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Scyther &rarr; Scizor__ - Level up with X Scissor
 - __Electabuzz &rarr; Electivire__ - Thunder Stone
 - __Porygon &rarr; Porygon 2__ - 
-- __Porygon 2 &rarr; Porygon Z __ - 
+- __Porygon 2 &rarr; Porygon Z__ - 
 - __Gligar &rarr; Gliscor__ - 
 - __Sneasel &rarr; Weavile__ - 
 
