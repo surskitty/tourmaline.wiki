@@ -56,27 +56,28 @@ Evolutionary stones are available through Pickup.
 - ___Dunsparce___ &rarr; Rusturf Tunnel
 - ___Munna___ &rarr; Rusturf Tunnel
 - ___Snubbull___ &rarr; Rusturf Tunnel
+- ___Cleffa___ &rarr; Meteor Falls; trade for Azurill in __Rustboro City__
 
 # After Stone Badge
-- ___Goldeen___ &rarr; 
-- ___Magikarp___ &rarr; 
-- ___Tentacool___ &rarr; 
+- ___Goldeen___ &rarr; Old Rod in many locations
+- ___Magikarp___ &rarr; Old Rod wherever there is water
+- ___Tentacool___ &rarr; Old Rod in many locations
 - ___Geodude___ &rarr; Jagged Pass
-- ___Nosepass___ &rarr; 
-- ___Roggenrola___ &rarr; 
-- ___Dwebble___ &rarr; 
-- ___Makuhita___ &rarr; 
-- ___Zubat___ &rarr; 
-- ___Onix___ &rarr; 
-- ___Timburr___ &rarr; 
-- ___Woobat___ &rarr; Jagged Pass
-- ___Sableye___ &rarr; 
-- ___Mawile___ &rarr; 
-- ___Aron___ &rarr; 
-- ___Deino___ &rarr; 
-- ___Carbink___ &rarr; 
-- ___Ferroseed___ &rarr; Jagged Pass
-- ___Machop___ &rarr; Jagged Pass
+- ___Nosepass___ &rarr; Granite Cave; Rock Smash in Granite Cave
+- ___Roggenrola___ &rarr; Granite Cave; Rock Smash in many locations
+- ___Dwebble___ &rarr; Granite Cave; Rock Smash in many locations
+- ___Makuhita___ &rarr; Granite Cave
+- ___Zubat___ &rarr; Granite Cave, Meteor Falls
+- ___Onix___ &rarr; Granite Cave 1F
+- ___Timburr___ &rarr; Granite Cave
+- ___Woobat___ &rarr; Granite Cave 1F, Jagged Pass
+- ___Sableye___ &rarr; Granite Cave
+- ___Mawile___ &rarr; Granite Cave
+- ___Aron___ &rarr; Granite Cave
+- ___Deino___ &rarr; Granite Cave, Meteor Falls
+- ___Carbink___ &rarr; Granite Cave, Fiery Path
+- ___Ferroseed___ &rarr; Granite Cave, Jagged Pass
+- ___Machop___ &rarr; Granite Cave, Jagged Pass
 
 # After Knuckle Badge
 - ___Gulpin___ &rarr; Route 110
@@ -132,10 +133,9 @@ Evolutionary stones are available through Pickup.
 - ___Misdreavus___ &rarr; Route 114
 - ___Skorupi___ &rarr; Route 114
 - ___Minior___ &rarr; Meteor Falls; Rock Smash in Route 114 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
+- ___Lunatone___ &rarr; Meteor Falls
+- ___Solrock___ &rarr; Meteor Falls
+- ___Druddigon___ &rarr; Meteor Falls
 - ______ &rarr; 
 
 # After Balance Badge
