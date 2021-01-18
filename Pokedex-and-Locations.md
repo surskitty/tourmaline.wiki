@@ -112,6 +112,7 @@ All appearance rates are at least 5%.
 - ___Magby___ &rarr; 
 - ___Salandit___ &rarr; 
 - ___Sandshrew___ &rarr; 
+- ___Togepi___ &rarr; Lavaridge Town egg
 
 # After Heat Badge
 - ___Cacnea___ &rarr; 
