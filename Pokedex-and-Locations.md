@@ -25,7 +25,7 @@ All appearance rates are at least 5%.
 - ___Munna___ → Route 121, Rusturf Tunnel
 - ___Nincada___ → Route 116, Petalburg Woods
 - ___Noibat___ → Rusturf Tunnel
-- ___Phantump___ → Petalburg Woods
+- ___Phantump___ → Route 123, Petalburg Woods
 - ___Pidgey___ → Route 109, Route 115, Route 116, Petalburg Woods
 - ___Pincurchin___ → Route 104, Route 109
 - ___Poochyena___ → Route 101, Route 102, Route 103, Route 117, Route 120, Petalburg Woods
@@ -34,7 +34,7 @@ All appearance rates are at least 5%.
 - ___Sandygast___ → Route 104, Route 109, Route 113
 - ___Seedot___ → Route 102, Route 114, Route 120
 - ___Sentret___ → Route 101, Route 109
-- ___Sewaddle___ → Route 101, Route 104, Petalburg Woods
+- ___Sewaddle___ → Route 101, Route 104, Route 123, Petalburg Woods
 - ___Shellos___ → Route 103, Route 110; Surfing in Route 103, Route 110
 - ___Shroomish___ → Petalburg Woods
 - ___Shuckle___ → Route 104; Rock Smash in many locations
@@ -103,7 +103,7 @@ All appearance rates are at least 5%.
 - ___Grimer___ → Fiery Path
 - ___Koffing___ → Fiery Path
 - ___Magby___ → Fiery Path
-- ___Meditite___ → Route 112
+- ___Meditite___ → Route 112, Mt Pyre Exterior, Mt Pyre Summit
 - ___Murkrow___ → Route 112
 - ___Numel___ → Route 112
 - ___Ponyta___ → Route 112
@@ -129,7 +129,7 @@ All appearance rates are at least 5%.
 - ___Lileep___ →
 - ___Lunatone___ → Meteor Falls
 - ___Minior___ → Meteor Falls; Rock Smash in Route 114
-- ___Misdreavus___ → Route 114
+- ___Misdreavus___ → Route 114, Mt Pyre
 - ___Seviper___ → Route 114
 - ___Skarmory___ → Route 113
 - ___Skorupi___ → Route 114
@@ -146,7 +146,7 @@ All appearance rates are at least 5%.
 - ___Rotom___ &rarr; New Mauville
 - ___Pichu___ &rarr; New Mauville
 - ___Wailmer___ &rarr; Good Rod in Route 105, Route 108, Route 124, Dewford Town; Super Rod in Route 105, Route 108, Route 124, Dewford Town
-- ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town; Super Rod in Route 108
+- ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 122, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town; Super Rod in Route 108
 - ___Skrelp___ &rarr; Surfing in Route 106, Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104, Route 106, Route 107, Route 108
 - ___Barboach___ &rarr; Good Rod in Route 111, Route 114, Route 120; Super Rod in Route 111, Route 120
 - ___Corphish___ &rarr; Good Rod in Route 102; Super Rod in Route 102
@@ -166,32 +166,45 @@ All appearance rates are at least 5%.
 - ___Absol___ &rarr; Route 120
 
 # After Feather Badge
-- ___Shuppet___ &rarr; Route 121
-- ___Duskull___ &rarr; Route 121
-- ___Elgyem___ &rarr; Route 121
-- ___Vulpix___ &rarr; 
-- ___Chingling___ &rarr; 
-- ______ &rarr; 
+- ___Shuppet___ &rarr; Route 121, Mt Pyre; Surfing in Route 122
+- ___Duskull___ &rarr; Route 121, Mt Pyre
+- ___Elgyem___ &rarr; Route 121, Mt Pyre
+- ___Vulpix___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
+- ___Chingling___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
+- ___Cubone___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
+- ___Bronzor___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
+- ___Slowpoke___ &rarr; Surfing in Route 121
 - ___Finneon___ &rarr; Surfing in Route 124; Good Rod in Route 124; Super Rod in Route 124
 - ___Alomomola___ &rarr; Surfing in Route 124; Super Rod in Route 124
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-
+- ___Psyduck___ &rarr; Safari Zone
+- ___Wynaut___ &rarr; Safari Zone
+- ___Natu___ &rarr; Safari Zone
+- ___Girafarig___ &rarr;  Safari Zone
+- ___Phanpy___ &rarr; Safari Zone
+- ___Pinsir___ &rarr; Safari Zone
+- ___Heracross___ &rarr; Safari Zone
+- ___Rhyhorn___ &rarr; Safari Zone
+- ___Snorunt___ &rarr; Shoal Cave
+- ___Spheal___ &rarr; Shoal Cave
+- ___Vanillite___ &rarr; Shoal Cave
+- ___Swinub___ &rarr; 
+- ___Corsola___ &rarr; 
+- ___Luvdisc___ &rarr; 
 
 # After Mind Badge
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
+- ___Clamperl___ &rarr; 
+- ___Relicanth___ &rarr; 
+- ___Chinchou___ &rarr; 
+- ___Beldum___ &rarr; 
 
-# After Rain Badge
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
+# Misc
+- ___Regirock___ &rarr; As canon.
+- ___Regice___ &rarr; As canon.
+- ___Registeel___ &rarr; As canon.
+- ___Regigigas___ &rarr; 
+- ___Latias___ and ___Latios___ &rarr; As canon.
+- ___Kyogre___ &rarr; As canon.
+- ___Groudon___ &rarr; As canon.
+- ___Rayquaza___ &rarr; As canon.
+- ___Jirachi___ &rarr; 
+- ___Deoxys___ &rarr; 
