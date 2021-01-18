@@ -11,15 +11,15 @@ Evolutionary stones are available through Pickup.
 - ___Lillipup___ &rarr; Route 101, Route 103
 - ___Zigzagoon___ &rarr; Route 101, Route 102, Route 103
 - ___Sentret___ &rarr; Route 101
-- ___Venipede___ &rarr; Route 101
+- ___Venipede___ &rarr; Route 101, Route 114
 - ___Weedle___ &rarr; Route 101
 - ___Wurmple___ &rarr; Route 101, Route 102, Petalburg Woods
 - ___Zorua___ &rarr; Route 101, Route 117
 - ___Growlithe___ &rarr; Route 103, Route 112, Route 116
-- ___Azurill___ &rarr; Route 102, Route 103, Route 104
-- ___Lotad___ &rarr; Route 102
-- ___Seedot___ &rarr; Route 102
-- ___Tympole___ &rarr; Route 102
+- ___Azurill___ &rarr; Route 102, Route 103, Route 104; Surfing in many other locations
+- ___Lotad___ &rarr; Route 102, Route 114
+- ___Seedot___ &rarr; Route 102, Route 114
+- ___Tympole___ &rarr; Route 102, Route 114
 - ___Surskit___ &rarr; Route 102, Route 117
 - ___Taillow___ &rarr; Route 104, Route 116, Petalburg Woods
 - ___Chatot___ &rarr; Route 103, Route 104
@@ -32,7 +32,7 @@ Evolutionary stones are available through Pickup.
 - ___Staryu___ &rarr; Route 104; Super Rod in Lilycove City
 - ___Pyukumuku___ &rarr; Route 104
 - ___Pincurchin___ &rarr; Route 104
-- ___Sandygast___ &rarr; Route 104
+- ___Sandygast___ &rarr; Route 104, Route 113
 - ___Krabby___ &rarr; Route 104
 - ___Wimpod___ &rarr; Route 104
 - ___Shuckle___ &rarr; Route 104; Rock Smash in many locations
@@ -44,7 +44,7 @@ Evolutionary stones are available through Pickup.
 - ___Morelull___ &rarr; Petalburg Woods
 - ___Cottonee___ &rarr; Petalburg Woods
 - ___Pidgey___ &rarr; Route 116, Petalburg Woods
-- ___Burmy___ &rarr; Route 116
+- ___Burmy___ &rarr; Route 113, Route 116
 - ___Joltik___ &rarr; Route 116
 - ___Skitty___ &rarr; Route 116
 - ___Buneary___ &rarr; Route 116
@@ -52,7 +52,7 @@ Evolutionary stones are available through Pickup.
 - ___Whismur___ &rarr; Route 116, Rusturf Tunnel
 - ___Noibat___ &rarr; Rusturf Tunnel
 - ___Mime Jr___ &rarr; Rusturf Tunnel
-- ___Jangmo-o___ &rarr; Rusturf Tunnel
+- ___Jangmo-o___ &rarr; Rusturf Tunnel, Route 113
 - ___Dunsparce___ &rarr; Rusturf Tunnel
 - ___Munna___ &rarr; Rusturf Tunnel
 - ___Snubbull___ &rarr; Rusturf Tunnel
@@ -61,7 +61,7 @@ Evolutionary stones are available through Pickup.
 - ___Goldeen___ &rarr; 
 - ___Magikarp___ &rarr; 
 - ___Tentacool___ &rarr; 
-- ___Geodude___ &rarr; 
+- ___Geodude___ &rarr; Jagged Pass
 - ___Nosepass___ &rarr; 
 - ___Roggenrola___ &rarr; 
 - ___Dwebble___ &rarr; 
@@ -69,30 +69,32 @@ Evolutionary stones are available through Pickup.
 - ___Zubat___ &rarr; 
 - ___Onix___ &rarr; 
 - ___Timburr___ &rarr; 
-- ___Woobat___ &rarr; 
+- ___Woobat___ &rarr; Jagged Pass
 - ___Sableye___ &rarr; 
 - ___Mawile___ &rarr; 
 - ___Aron___ &rarr; 
 - ___Deino___ &rarr; 
 - ___Carbink___ &rarr; 
-- ___Ferroseed___ &rarr; 
-- ___Machop___ &rarr; 
+- ___Ferroseed___ &rarr; Jagged Pass
+- ___Machop___ &rarr; Jagged Pass
 
 # After Knuckle Badge
-- ___Gulpin___ &rarr; 
-- ___Trubbish___ &rarr; 
-- ___Klink___ &rarr; 
-- ___Plusle___ &rarr; 
-- ___Minun___ &rarr; 
-- ___Magnemite___ &rarr; 
-- ___Pachirisu___ &rarr; 
-- ___Oddish___ &rarr; 
+- ___Gulpin___ &rarr; Route 110
+- ___Trubbish___ &rarr; Route 110, Jagged Pass
+- ___Klink___ &rarr; Route 110, Route 113, New Mauville
+- ___Plusle___ &rarr; Route 110
+- ___Minun___ &rarr; Route 110
+- ___Magnemite___ &rarr; Route 110, New Mauville
+- ___Pachirisu___ &rarr; Route 110
+- ___Oddish___ &rarr; Route 110
 - ___Budew___ &rarr; 
 - ___Volbeat___ &rarr; 
 - ___Illumise___ &rarr; 
 - ___Happiny___ &rarr; 
 - ___Ditto___ &rarr; 
 - ___Riolu___ &rarr; 
+
+# After Dynamo Badge
 - ___Sandile___ &rarr; 
 - ___Trapinch___ &rarr; 
 - ___Numel___ &rarr; 
@@ -100,6 +102,65 @@ Evolutionary stones are available through Pickup.
 - ___Tyrogue___ &rarr; 
 - ___Doduo___ &rarr; 
 - ___Farfetch'd___ &rarr; 
+- ___Aipom___ &rarr; 
+- ___Murkrow___ &rarr; 
+- ___Meditite___ &rarr; 
+- ___Slugma___ &rarr; 
+- ___Torkoal___ &rarr; 
+- ___Grimer___ &rarr; 
+- ___Koffing___ &rarr; 
+- ___Diglett___ &rarr; 
+- ___Magby___ &rarr; 
+- ___Salandit___ &rarr; 
+- ___Sandshrew___ &rarr; 
+
+# After Heat Badge
+- ___Cacnea___ &rarr; 
+- ___Baltoy___ &rarr; 
+- ___Lileep___ &rarr; 
+- ___Anorith___ &rarr; 
+- ___Gible___ &rarr; 
+- ___Darumaka___ &rarr; 
+- ___Hippopotas___ &rarr; 
+- ___Golett___ &rarr; 
+- ___Spoink___ &rarr; Jagged Pass
+- ___Spinda___ &rarr; Route 113
+- ___Skarmory___ &rarr; Route 113
+- ___Swablu___ &rarr; Route 114
+- ___Zangoose___ &rarr; Route 114
+- ___Seviper___ &rarr; Route 114
+- ___Misdreavus___ &rarr; Route 114
+- ___Skorupi___ &rarr; Route 114
+- ___Minior___ &rarr; Meteor Falls; Rock Smash in Route 114 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+
+# After Balance Badge
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+
+# After Mind Badge
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+
+# After Rain Badge
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
 - ______ &rarr; 
 - ______ &rarr; 
 - ______ &rarr; 
