@@ -15,7 +15,7 @@ Evolutionary stones are available through Pickup.
 - ___Weedle___ &rarr; Route 101
 - ___Wurmple___ &rarr; Route 101, Route 102, Petalburg Woods
 - ___Zorua___ &rarr; Route 101, Route 117
-- ___Growlithe___ &rarr; Route 103, Route 116
+- ___Growlithe___ &rarr; Route 103, Route 112, Route 116
 - ___Azurill___ &rarr; Route 102, Route 103, Route 104
 - ___Lotad___ &rarr; Route 102
 - ___Seedot___ &rarr; Route 102
