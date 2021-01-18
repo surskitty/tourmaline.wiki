@@ -42,6 +42,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Alakazam__ - _Psyshock_
 - __Altaria__ - _Moonblast_
 - __Ampharos__ - _Dragon Pulse_
+- __Audino__ - _Life Dew_
 - __Banette__ - _Hex_
 - __Beedrill__ - _Fell Stinger_
 - __Blaziken__ - _Blaze Kick_
@@ -53,6 +54,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Gyarados__ - _Dragon Dance_
 - __Latias__ - _Mist Ball_
 - __Latios__ - _Luster Purge_
+- __Lopunny__ - _Bounce_
 - __Lucario__ - _Aura Sphere_
 - __Manectric__ - _Discharge_
 - __Mawile__ - _Play Rough_
@@ -79,6 +81,4 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Heracross__ - _Megahorn_
 - __Houndoom__ - _Foul Play_
 - __Tyranitar__ - _Stone Edge_
-- __Lopunny__ - _Bounce_
-- __Audino__ - _Life Dew_
 - __Diancie__ - _Diamond Storm_
