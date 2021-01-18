@@ -1,0 +1,106 @@
+All appearance rates are at least 5%.
+
+Most evolutionary stones are available through Pickup.
+
+# No Badges
+- ___Treecko___ &rarr; Starter; Mirage Island
+- ___Torchic___ &rarr; Starter; Mirage Island
+- ___Mudkip___ &rarr; Starter; Mirage Island
+- ___Eevee___ &rarr; First Rival Encounter; Route 116
+- ___Poochyena___ &rarr; Route 101, Route 102, Route 103, Route 104,  Petalburg Woods, Route 117
+- ___Lillipup___ &rarr; Route 101, Route 103
+- ___Zigzagoon___ &rarr; Route 101, Route 102, Route 103
+- ___Sentret___ &rarr; Route 101
+- ___Venipede___ &rarr; Route 101
+- ___Weedle___ &rarr; Route 101
+- ___Wurmple___ &rarr; Route 101, Route 102, Petalburg Woods
+- ___Zorua___ &rarr; Route 101, Route 117
+- ___Growlithe___ &rarr; Route 103, Route 116
+- ___Azurill___ &rarr; Route 102, Route 103, Route 104
+- ___Lotad___ &rarr; Route 102
+- ___Seedot___ &rarr; Route 102
+- ___Tympole___ &rarr; Route 102
+- ___Surskit___ &rarr; Route 102, Route 117
+- ___Taillow___ &rarr; Route 104, Route 116, Petalburg Woods
+- ___Chatot___ &rarr; 
+- ___Wingull___ &rarr; 
+- ___Shellos___ &rarr; 
+- ___Ralts___ &rarr; 
+- ___Solosis___ &rarr; 
+- ___Gothita___ &rarr; 
+- ___Mareep___ &rarr; 
+- ___Staryu___ &rarr; 
+- ___Pyukumuku___ &rarr; 
+- ___Pincurchin___ &rarr; 
+- ___Sandygast___ &rarr; 
+- ___Krabby___ &rarr; 
+- ___Wimpod___ &rarr; 
+- ___Shuckle___ &rarr; 
+- ___Sewaddle___ &rarr; 
+- ___Nincada___ &rarr; 
+- ___Paras___ &rarr; 
+- ___Shroomish___ &rarr; 
+- ___Slakoth___ &rarr; 
+- ___Phantump___ &rarr; 
+- ___Morelull___ &rarr; 
+- ___Cottonee___ &rarr; 
+- ___Burmy___ &rarr; 
+- ___Joltik___ &rarr; 
+- ___Skitty___ &rarr; 
+- ___Buneary___ &rarr; 
+- ___Pidgey___ &rarr; 
+- ___Abra___ &rarr; 
+- ___Whismur___ &rarr; 
+- ___Noibat___ &rarr; 
+- ___Mime Jr___ &rarr; 
+- ___Jangmo-o___ &rarr; 
+- ___Dunsparce___ &rarr; 
+- ___Munna___ &rarr; 
+- ___Snubbull___ &rarr; 
+
+# After Stone Badge
+- ___Goldeen___ &rarr; 
+- ___Magikarp___ &rarr; 
+- ___Tentacool___ &rarr; 
+- ___Geodude___ &rarr; 
+- ___Nosepass___ &rarr; 
+- ___Roggenrola___ &rarr; 
+- ___Dwebble___ &rarr; 
+- ___Makuhita___ &rarr; 
+- ___Zubat___ &rarr; 
+- ___Onix___ &rarr; 
+- ___Timburr___ &rarr; 
+- ___Woobat___ &rarr; 
+- ___Sableye___ &rarr; 
+- ___Mawile___ &rarr; 
+- ___Aron___ &rarr; 
+- ___Deino___ &rarr; 
+- ___Carbink___ &rarr; 
+- ___Ferroseed___ &rarr; 
+- ___Machop___ &rarr; 
+
+# After Knuckle Badge
+- ___Gulpin___ &rarr; 
+- ___Trubbish___ &rarr; 
+- ___Klink___ &rarr; 
+- ___Plusle___ &rarr; 
+- ___Minun___ &rarr; 
+- ___Magnemite___ &rarr; 
+- ___Pachirisu___ &rarr; 
+- ___Oddish___ &rarr; 
+- ___Budew___ &rarr; 
+- ___Volbeat___ &rarr; 
+- ___Illumise___ &rarr; 
+- ___Happiny___ &rarr; 
+- ___Ditto___ &rarr; 
+- ___Riolu___ &rarr; 
+- ___Sandile___ &rarr; 
+- ___Trapinch___ &rarr; 
+- ___Numel___ &rarr; 
+- ___Ponyta___ &rarr; 
+- ___Tyrogue___ &rarr; 
+- ___Doduo___ &rarr; 
+- ___Farfetch'd___ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
