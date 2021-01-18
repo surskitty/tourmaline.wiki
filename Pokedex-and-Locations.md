@@ -1,7 +1,5 @@
 All appearance rates are at least 5%.
 
-Evolutionary stones are available through Pickup.
-
 # No Badges
 - ___Treecko___ &rarr; Starter; Mirage Island
 - ___Torchic___ &rarr; Starter; Mirage Island
@@ -62,9 +60,9 @@ Evolutionary stones are available through Pickup.
 - ___Goldeen___ &rarr; Old Rod in many locations
 - ___Magikarp___ &rarr; Old Rod wherever there is water
 - ___Tentacool___ &rarr; Old Rod in many locations
-- ___Geodude___ &rarr; Jagged Pass
+- ___Geodude___ &rarr; Granite Cave, Jagged Pass; Rock Smash in Granite Cave, Route 111, Route 114
 - ___Nosepass___ &rarr; Granite Cave; Rock Smash in Granite Cave
-- ___Roggenrola___ &rarr; Granite Cave; Rock Smash in many locations
+- ___Roggenrola___ &rarr; Granite Cave; Rock Smash in Route 111
 - ___Dwebble___ &rarr; Granite Cave; Rock Smash in many locations
 - ___Makuhita___ &rarr; Granite Cave
 - ___Zubat___ &rarr; Granite Cave, Meteor Falls
