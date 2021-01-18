@@ -1,13 +1,13 @@
 All appearance rates are at least 5%.
 
-Most evolutionary stones are available through Pickup.
+Evolutionary stones are available through Pickup.
 
 # No Badges
 - ___Treecko___ &rarr; Starter; Mirage Island
 - ___Torchic___ &rarr; Starter; Mirage Island
 - ___Mudkip___ &rarr; Starter; Mirage Island
 - ___Eevee___ &rarr; First Rival Encounter; Route 116
-- ___Poochyena___ &rarr; Route 101, Route 102, Route 103, Route 104,  Petalburg Woods, Route 117
+- ___Poochyena___ &rarr; Route 101, Route 102, Route 103, Petalburg Woods, Route 117
 - ___Lillipup___ &rarr; Route 101, Route 103
 - ___Zigzagoon___ &rarr; Route 101, Route 102, Route 103
 - ___Sentret___ &rarr; Route 101
@@ -22,41 +22,40 @@ Most evolutionary stones are available through Pickup.
 - ___Tympole___ &rarr; Route 102
 - ___Surskit___ &rarr; Route 102, Route 117
 - ___Taillow___ &rarr; Route 104, Route 116, Petalburg Woods
-- ___Chatot___ &rarr; 
-- ___Wingull___ &rarr; 
-- ___Shellos___ &rarr; 
-- ___Ralts___ &rarr; 
-- ___Solosis___ &rarr; 
-- ___Gothita___ &rarr; 
-- ___Mareep___ &rarr; 
-- ___Staryu___ &rarr; 
-- ___Pyukumuku___ &rarr; 
-- ___Pincurchin___ &rarr; 
-- ___Sandygast___ &rarr; 
-- ___Krabby___ &rarr; 
-- ___Wimpod___ &rarr; 
-- ___Shuckle___ &rarr; 
-- ___Sewaddle___ &rarr; 
-- ___Nincada___ &rarr; 
-- ___Paras___ &rarr; 
-- ___Shroomish___ &rarr; 
-- ___Slakoth___ &rarr; 
-- ___Phantump___ &rarr; 
-- ___Morelull___ &rarr; 
-- ___Cottonee___ &rarr; 
-- ___Burmy___ &rarr; 
-- ___Joltik___ &rarr; 
-- ___Skitty___ &rarr; 
-- ___Buneary___ &rarr; 
-- ___Pidgey___ &rarr; 
-- ___Abra___ &rarr; 
-- ___Whismur___ &rarr; 
-- ___Noibat___ &rarr; 
-- ___Mime Jr___ &rarr; 
-- ___Jangmo-o___ &rarr; 
-- ___Dunsparce___ &rarr; 
-- ___Munna___ &rarr; 
-- ___Snubbull___ &rarr; 
+- ___Chatot___ &rarr; Route 103, Route 104
+- ___Wingull___ &rarr; Route 103, Route 104, Route 110; Surf in many locations
+- ___Shellos___ &rarr; Route 103, Route 110
+- ___Ralts___ &rarr; Route 102
+- ___Solosis___ &rarr; Route 102
+- ___Gothita___ &rarr; Route 102
+- ___Mareep___ &rarr; Route 103, Altering Cave
+- ___Staryu___ &rarr; Route 104; Super Rod in Lilycove City
+- ___Pyukumuku___ &rarr; Route 104
+- ___Pincurchin___ &rarr; Route 104
+- ___Sandygast___ &rarr; Route 104
+- ___Krabby___ &rarr; Route 104
+- ___Wimpod___ &rarr; Route 104
+- ___Shuckle___ &rarr; Route 104; Rock Smash in many locations
+- ___Sewaddle___ &rarr; Route 101, Route 104, Petalburg Woods
+- ___Nincada___ &rarr; Route 116, Petalburg Woods
+- ___Shroomish___ &rarr; Petalburg Woods
+- ___Slakoth___ &rarr; Petalburg Woods
+- ___Phantump___ &rarr; Petalburg Woods
+- ___Morelull___ &rarr; Petalburg Woods
+- ___Cottonee___ &rarr; Petalburg Woods
+- ___Pidgey___ &rarr; Route 116, Petalburg Woods
+- ___Burmy___ &rarr; Route 116
+- ___Joltik___ &rarr; Route 116
+- ___Skitty___ &rarr; Route 116
+- ___Buneary___ &rarr; Route 116
+- ___Abra___ &rarr; Route 116, Rusturf Tunnel, Granite Cave
+- ___Whismur___ &rarr; Route 116, Rusturf Tunnel
+- ___Noibat___ &rarr; Rusturf Tunnel
+- ___Mime Jr___ &rarr; Rusturf Tunnel
+- ___Jangmo-o___ &rarr; Rusturf Tunnel
+- ___Dunsparce___ &rarr; Rusturf Tunnel
+- ___Munna___ &rarr; Rusturf Tunnel
+- ___Snubbull___ &rarr; Rusturf Tunnel
 
 # After Stone Badge
 - ___Goldeen___ &rarr; 
