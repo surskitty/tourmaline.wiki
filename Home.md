@@ -10,3 +10,7 @@ Tourmaline takes significant advantage of [RH Hideout](https://github.com/rh-hid
 - [Pokedex and Locations](https://github.com/surskitty/tourmaline/wiki/Pokedex-and-Locations)
 
 ## General Tips
+- All Pok&eacute;mon Centers contain a move reminder. Please take advantage of this. Many moves that are bad or useless in single battles are very good in doubles.
+- Many trainers use hold items. Steal them.
+- The Flying Taxi has a cabbie in most major cities.
+- If your Pok&eacute;mon has the wrong ability, that can be fixed later. This includes hidden abilities.
