@@ -6,4 +6,5 @@ Tourmaline takes significant advantage of [RH Hideout](https://github.com/rh-hid
 
 ## Index
 - [Evolution Changes](https://github.com/surskitty/tourmaline/wiki/Evolution-Changes)
+- [Major Item Locations](https://github.com/surskitty/tourmaline/wiki/Major-Item-Locations)
 - [Pokedex and Locations](https://github.com/surskitty/tourmaline/wiki/Pokedex-and-Locations)
