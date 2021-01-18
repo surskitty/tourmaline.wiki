@@ -117,7 +117,7 @@ All appearance rates are at least 5%.
 - ___Togepi___ &rarr; Lavaridge Town egg, Mirage Island
 
 # After Heat Badge
-- ___Anorith___ →
+- ___Anorith___ → Route 111, Desert Underpass
 - ___Bagon___ → Meteor Falls
 - ___Baltoy___ → Route 111
 - ___Cacnea___ → Route 111
@@ -126,7 +126,7 @@ All appearance rates are at least 5%.
 - ___Gible___ → Route 111
 - ___Golett___ → Route 111
 - ___Hippopotas___ → Route 111
-- ___Lileep___ →
+- ___Lileep___ → Route 111, Desert Underpass
 - ___Lunatone___ → Meteor Falls
 - ___Minior___ → Meteor Falls; Rock Smash in Route 114
 - ___Misdreavus___ → Route 114, Mt Pyre
@@ -140,62 +140,61 @@ All appearance rates are at least 5%.
 - ___Zangoose___ → Route 114
 
 # After Balance Badge
-- ___Igglybuff___ &rarr; Route 115
+- ___Absol___ &rarr; Route 120
 - ___Audino___ &rarr; Route 115, Route 119
-- ___Voltorb___ &rarr; New Mauville
-- ___Rotom___ &rarr; New Mauville
-- ___Pichu___ &rarr; New Mauville
-- ___Wailmer___ &rarr; Good Rod in Route 105, Route 108, Route 124, Dewford Town; Super Rod in Route 105, Route 108, Route 124, Dewford Town
-- ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 122, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town; Super Rod in Route 108
-- ___Skrelp___ &rarr; Surfing in Route 106, Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104, Route 106, Route 107, Route 108
 - ___Barboach___ &rarr; Good Rod in Route 111, Route 114, Route 120; Super Rod in Route 111, Route 120
-- ___Corphish___ &rarr; Good Rod in Route 102; Super Rod in Route 102
 - ___Carvanha___ &rarr; Surfing in Route 118, Good Rod in Route 118, Route 119
 - ___Clauncher___ &rarr; Surfing in Route 105, Dewford Town; Super Rod in Route 105, Route 107, Route 108, Dewford Town
-- ___Pineco___ &rarr; Altering Cave, Route 118
-- ___Houndour___ &rarr; Altering Cave
-- ___Teddiursa___ &rarr; Altering Cave 
-- ___Stantler___ &rarr; Altering Cave
-- ___Wailmer___ &rarr; Good Rod in Route 103, Route 110; Super Rod in Route 103, Route 106, Route 107, Route 110
-- ___Kecleon___ &rarr; Route 118, Route 119, Route 120, Route 121
-- ___Shinx___ &rarr; Route 118, Route 119
+- ___Corphish___ &rarr; Good Rod in Route 102; Super Rod in Route 102
 - ___Espurr___ &rarr; Route 118, Route 119
-- ___Horsea___ &rarr; Surfing in Abandoned Ship
-- ___Tropius___ &rarr; Route 119
 - ___Feebas___ &rarr; Fishing under the Weather Institute Bridge; Fishing next to the rock at the south of Route 119; Super Rod in Route 119
-- ___Absol___ &rarr; Route 120
+- ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 122, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town; Super Rod in Route 108
+- ___Horsea___ &rarr; Surfing in Abandoned Ship
+- ___Houndour___ &rarr; Altering Cave
+- ___Igglybuff___ &rarr; Route 115
+- ___Kecleon___ &rarr; Route 118, Route 119, Route 120, Route 121
+- ___Pichu___ &rarr; New Mauville
+- ___Pineco___ &rarr; Altering Cave, Route 118
+- ___Rotom___ &rarr; New Mauville
+- ___Shinx___ &rarr; Route 118, Route 119
+- ___Skrelp___ &rarr; Surfing in Route 106, Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104, Route 106, Route 107, Route 108
+- ___Stantler___ &rarr; Altering Cave
+- ___Teddiursa___ &rarr; Altering Cave
+- ___Tropius___ &rarr; Route 119
+- ___Voltorb___ &rarr; New Mauville
+- ___Wailmer___ &rarr; Good Rod in Route 105, Route 108, Route 124, Dewford Town; Super Rod in Route 105, Route 108, Route 124, Dewford Town
 
 # After Feather Badge
-- ___Shuppet___ &rarr; Route 121, Mt Pyre; Surfing in Route 122
+- ___Alomomola___ &rarr; Surfing in Route 124; Super Rod in Route 124
+- ___Bronzor___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
+- ___Chingling___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
+- ___Corsola___ &rarr;
+- ___Cubone___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
 - ___Duskull___ &rarr; Route 121, Mt Pyre
 - ___Elgyem___ &rarr; Route 121, Mt Pyre
-- ___Vulpix___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
-- ___Chingling___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
-- ___Cubone___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
-- ___Bronzor___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
-- ___Slowpoke___ &rarr; Surfing in Route 121
 - ___Finneon___ &rarr; Surfing in Route 124; Good Rod in Route 124; Super Rod in Route 124
-- ___Alomomola___ &rarr; Surfing in Route 124; Super Rod in Route 124
-- ___Psyduck___ &rarr; Safari Zone
-- ___Wynaut___ &rarr; Safari Zone
-- ___Natu___ &rarr; Safari Zone
 - ___Girafarig___ &rarr;  Safari Zone
+- ___Heracross___ &rarr; Safari Zone
+- ___Luvdisc___ &rarr;
+- ___Natu___ &rarr; Safari Zone
 - ___Phanpy___ &rarr; Safari Zone
 - ___Pinsir___ &rarr; Safari Zone
-- ___Heracross___ &rarr; Safari Zone
+- ___Psyduck___ &rarr; Safari Zone
 - ___Rhyhorn___ &rarr; Safari Zone
+- ___Shuppet___ &rarr; Route 121, Mt Pyre; Surfing in Route 122
+- ___Slowpoke___ &rarr; Surfing in Route 121
 - ___Snorunt___ &rarr; Shoal Cave
 - ___Spheal___ &rarr; Shoal Cave
+- ___Swinub___ &rarr;
 - ___Vanillite___ &rarr; Shoal Cave
-- ___Swinub___ &rarr; 
-- ___Corsola___ &rarr; 
-- ___Luvdisc___ &rarr; 
+- ___Vulpix___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
+- ___Wynaut___ &rarr; Safari Zone, Mirage Island
 
 # After Mind Badge
+- ___Beldum___ &rarr; 
+- ___Chinchou___ &rarr; 
 - ___Clamperl___ &rarr; 
 - ___Relicanth___ &rarr; 
-- ___Chinchou___ &rarr; 
-- ___Beldum___ &rarr; 
 
 # Misc
 - ___Regirock___ &rarr; As canon.
@@ -206,5 +205,7 @@ All appearance rates are at least 5%.
 - ___Kyogre___ &rarr; As canon.
 - ___Groudon___ &rarr; As canon.
 - ___Rayquaza___ &rarr; As canon.
+- ___Ho-oh___ &rarr; 
+- ___Lugia___ &rarr; 
 - ___Jirachi___ &rarr; 
 - ___Deoxys___ &rarr; 
