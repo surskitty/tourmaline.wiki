@@ -1,7 +1,5 @@
 All appearance rates are at least 5%.
 
-All appearance rates are at least 5%.
-
 # No Badges
 - ___Treecko___ &rarr; Starter; Mirage Island
 - ___Torchic___ &rarr; Starter; Mirage Island
@@ -18,7 +16,7 @@ All appearance rates are at least 5%.
 - ___Growlithe___ → Route 103, Route 112, Route 116
 - ___Jangmo-o___ → Rusturf Tunnel, Route 113
 - ___Joltik___ → Route 116
-- ___Krabby___ → Route 104; Surfing in Route 104; Good Rod in Route 104; Super Rod in Route 104
+- ___Krabby___ → Route 104; Surfing in Route 104, Route 107; Good Rod in Route 104; Super Rod in Route 104
 - ___Lillipup___ → Route 101, Route 103
 - ___Lotad___ → Route 102, Route 114
 - ___Mareep___ → Route 103, Altering Cave
@@ -30,7 +28,7 @@ All appearance rates are at least 5%.
 - ___Phantump___ → Petalburg Woods
 - ___Pidgey___ → Route 116, Petalburg Woods
 - ___Pincurchin___ → Route 104
-- ___Poochyena___ → Route 101, Route 102, Route 103, Petalburg Woods, Route 117
+- ___Poochyena___ → Route 101, Route 102, Route 103, Route 117, Petalburg Woods
 - ___Pyukumuku___ → Route 104
 - ___Ralts___ → Route 102
 - ___Sandygast___ → Route 104, Route 113
@@ -74,7 +72,7 @@ All appearance rates are at least 5%.
 - ___Onix___ → Granite Cave 1F
 - ___Roggenrola___ → Granite Cave; Rock Smash in Route 111
 - ___Sableye___ → Granite Cave
-- ___Tentacool___ → Old Rod in Route 103; Good Rod in Route 103; Super Rod in Route 103; Surfing in Route 103
+- ___Tentacool___ → Old Rod in Route 103, Route 106; Good Rod in Route 103, Route 106; Super Rod in Route 103; Surfing in Route 103, Route 106
 - ___Timburr___ → Granite Cave
 - ___Woobat___ → Granite Cave 1F, Jagged Pass
 - ___Zubat___ → Altering Cave, Granite Cave, Meteor Falls
@@ -147,18 +145,18 @@ All appearance rates are at least 5%.
 - ___Voltorb___ &rarr; New Mauville
 - ___Rotom___ &rarr; New Mauville
 - ___Pichu___ &rarr; New Mauville
-- ___Wailmer___ &rarr; Good Rod in Route 105, Route 124, Dewford Town; Super Rod in Route 105, Route 124, Dewford Town
-- ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town
-- ___Skrelp___ &rarr; Surfing in Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104
+- ___Wailmer___ &rarr; Good Rod in Route 105, Route 108, Route 124, Dewford Town; Super Rod in Route 105, Route 108, Route 124, Dewford Town
+- ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town; Super Rod in Route 108
+- ___Skrelp___ &rarr; Surfing in Route 106, Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104, Route 106, Route 107, Route 108
 - ___Barboach___ &rarr; Good Rod in Route 111, Route 114; Super Rod in Route 111
 - ___Corphish___ &rarr; Good Rod in Route 102; Super Rod in Route 102
 - ___Carvanha___ &rarr; Surfing in Route 118, Good Rod in Route 118, Route 119
-- ___Clauncher___ &rarr; Surfing in Route 105, Dewford Town; Super Rod in Route 105, Dewford Town
+- ___Clauncher___ &rarr; Surfing in Route 105, Dewford Town; Super Rod in Route 105, Route 107, Route 108, Dewford Town
 - ___Pineco___ &rarr; Altering Cave, Route 118
 - ___Houndour___ &rarr; Altering Cave
 - ___Teddiursa___ &rarr; Altering Cave 
 - ___Stantler___ &rarr; Altering Cave
-- ___Wailmer___ &rarr; Good Rod in Route 103, Route 110; Super Rod in Route 103, Route 110
+- ___Wailmer___ &rarr; Good Rod in Route 103, Route 110; Super Rod in Route 103, Route 106, Route 107, Route 110
 - ___Kecleon___ &rarr; Route 118
 - ___Shinx___ &rarr; Route 118
 - ___Espurr___ &rarr; Route 118
@@ -180,6 +178,7 @@ All appearance rates are at least 5%.
 - ______ &rarr; 
 - ______ &rarr; 
 - ______ &rarr; 
+
 
 # After Mind Badge
 - ______ &rarr; 
