@@ -1,12 +1,14 @@
 All appearance rates are at least 5%.
 
+All appearance rates are at least 5%.
+
 # No Badges
 - ___Treecko___ &rarr; Starter; Mirage Island
 - ___Torchic___ &rarr; Starter; Mirage Island
 - ___Mudkip___ &rarr; Starter; Mirage Island
 - ___Eevee___ &rarr; First Rival Encounter; Route 116
 - ___Abra___ → Route 116, Rusturf Tunnel, Granite Cave
-- ___Azurill___ → Route 102, Route 103, Route 104, Route 117; Surfing in many locations
+- ___Azurill___ → Route 102, Route 103, Route 104, Route 117; Surfing in Route 102, 
 - ___Buneary___ → Route 116
 - ___Burmy___ → Route 113, Route 116
 - ___Chatot___ → Route 103, Route 104
@@ -16,7 +18,7 @@ All appearance rates are at least 5%.
 - ___Growlithe___ → Route 103, Route 112, Route 116
 - ___Jangmo-o___ → Rusturf Tunnel, Route 113
 - ___Joltik___ → Route 116
-- ___Krabby___ → Route 104
+- ___Krabby___ → Route 104; Surfing in Route 104; Good Rod in Route 104; Super Rod in Route 104
 - ___Lillipup___ → Route 101, Route 103
 - ___Lotad___ → Route 102, Route 114
 - ___Mareep___ → Route 103, Altering Cave
@@ -35,7 +37,7 @@ All appearance rates are at least 5%.
 - ___Seedot___ → Route 102, Route 114
 - ___Sentret___ → Route 101
 - ___Sewaddle___ → Route 101, Route 104, Petalburg Woods
-- ___Shellos___ → Route 103, Route 110
+- ___Shellos___ → Route 103, Route 110; Surfing in Route 103, Route 110
 - ___Shroomish___ → Petalburg Woods
 - ___Shuckle___ → Route 104; Rock Smash in many locations
 - ___Skitty___ → Route 116
@@ -43,16 +45,16 @@ All appearance rates are at least 5%.
 - ___Snubbull___ → Rusturf Tunnel
 - ___Solosis___ → Route 102
 - ___Staryu___ → Route 104; Super Rod in Lilycove City
-- ___Surskit___ → Route 102, Route 117
+- ___Surskit___ → Route 102, Route 117; Surfing in Route 102
 - ___Taillow___ → Route 104, Route 116, Petalburg Woods
-- ___Tympole___ → Route 102, Route 114
+- ___Tympole___ → Route 102, Route 114; Surfing in Route 102, Route 111
 - ___Venipede___ → Route 101, Route 114
 - ___Weedle___ → Route 101
 - ___Whismur___ → Route 116, Rusturf Tunnel
 - ___Wimpod___ → Route 104
 - ___Wingull___ → Route 103, Route 104, Route 110; Surf in many locations
 - ___Wurmple___ → Route 101, Route 102, Petalburg Woods
-- ___Zigzagoon___ → Route 101, Route 102, Route 103
+- ___Zigzagoon___ → Route 101, Route 102, Route 103, Route 118
 - ___Zorua___ → Route 101, Route 117
 - ___Cleffa___ &rarr; Meteor Falls; trade for Azurill in __Rustboro City__
 
@@ -60,29 +62,30 @@ All appearance rates are at least 5%.
 - ___Aron___ → Granite Cave
 - ___Carbink___ → Granite Cave, Fiery Path
 - ___Deino___ → Granite Cave, Meteor Falls
-- ___Dwebble___ → Granite Cave; Rock Smash in many locations
+- ___Dwebble___ → Granite Cave; Rock Smash in Granite Cave, Route 111
 - ___Ferroseed___ → Granite Cave, Jagged Pass
 - ___Geodude___ → Granite Cave, Jagged Pass; Rock Smash in Granite Cave, Route 111, Route 114
-- ___Goldeen___ → Old Rod in many locations; Surfing in Route 117
+- ___Goldeen___ → Old Rod in Route 102; Good Rod in Route 102; Super Rod in Route 102; Surfing in Route 102, Route 117
 - ___Machop___ → Route 112, Granite Cave, Jagged Pass
-- ___Magikarp___ → Old Rod wherever there is water
+- ___Magikarp___ → Old Rod in every body of water.
 - ___Makuhita___ → Granite Cave
 - ___Mawile___ → Granite Cave
 - ___Nosepass___ → Granite Cave; Rock Smash in Granite Cave
 - ___Onix___ → Granite Cave 1F
 - ___Roggenrola___ → Granite Cave; Rock Smash in Route 111
 - ___Sableye___ → Granite Cave
-- ___Tentacool___ → Old Rod in many locations
+- ___Tentacool___ → Old Rod in Route 103; Good Rod in Route 103; Super Rod in Route 103; Surfing in Route 103
 - ___Timburr___ → Granite Cave
 - ___Woobat___ → Granite Cave 1F, Jagged Pass
-- ___Zubat___ → Granite Cave, Meteor Falls
+- ___Zubat___ → Altering Cave, Granite Cave, Meteor Falls
 
 # After Knuckle Badge
 - ___Budew___ → Route 117
-- ___Deerling___ → Route 117
+- ___Deerling___ → Route 117, Route 118
 - ___Ditto___ → Route 117
+- ___Electrike___ → Route 110, Route 118
 - ___Gulpin___ → Route 110
-- ___Happiny___ → Route 117
+- ___Happiny___ → Route 117, Mirage Island
 - ___Illumise___ → Route 117
 - ___Klink___ → Route 110, Route 113, New Mauville
 - ___Magnemite___ → Route 110, New Mauville
@@ -90,12 +93,12 @@ All appearance rates are at least 5%.
 - ___Oddish___ → Route 110, Route 117
 - ___Pachirisu___ → Route 110, New Mauville
 - ___Plusle___ → Route 110
-- ___Riolu___ → Route 117
+- ___Riolu___ → Route 117, Mirage Island
 - ___Trubbish___ → Route 110, Jagged Pass
 - ___Volbeat___ → Route 117
 
 # After Dynamo Badge
-- ___Aipom___ → Route 112
+- ___Aipom___ → Route 112, Route 118, Altering Cave
 - ___Diglett___ → Fiery Path
 - ___Doduo___ → Route 112
 - ___Farfetch'd___ → Route 112
@@ -113,7 +116,7 @@ All appearance rates are at least 5%.
 - ___Torkoal___ → Fiery Path
 - ___Trapinch___ → Route 111, Route 113; Rock Smash in Route 111
 - ___Tyrogue___ → Route 112
-- ___Togepi___ &rarr; Lavaridge Town egg
+- ___Togepi___ &rarr; Lavaridge Town egg, Mirage Island
 
 # After Heat Badge
 - ___Anorith___ →
@@ -144,22 +147,39 @@ All appearance rates are at least 5%.
 - ___Voltorb___ &rarr; New Mauville
 - ___Rotom___ &rarr; New Mauville
 - ___Pichu___ &rarr; New Mauville
-- ___Wailmer___ &rarr; Good Rod in Dewford Town
-- ___Frillish___ &rarr; Surfing in Dewford Town; Good Rod in Dewford Town
-- ___Skrelp___ &rarr; Good Rod in Dewford Town
-- ___Barboach___ &rarr; Good Rod in many locations
-- ___Corphish___ &rarr; Good Rod in many locations
-- ___Carvanha___ &rarr; Good Rod in Route 118, Route 119
-- ___Clauncher___ &rarr; Surfing in Dewford Town
+- ___Wailmer___ &rarr; Good Rod in Route 105, Route 124, Dewford Town; Super Rod in Route 105, Route 124, Dewford Town
+- ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town
+- ___Skrelp___ &rarr; Surfing in Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104
+- ___Barboach___ &rarr; Good Rod in Route 111, Route 114; Super Rod in Route 111
+- ___Corphish___ &rarr; Good Rod in Route 102; Super Rod in Route 102
+- ___Carvanha___ &rarr; Surfing in Route 118, Good Rod in Route 118, Route 119
+- ___Clauncher___ &rarr; Surfing in Route 105, Dewford Town; Super Rod in Route 105, Dewford Town
+- ___Pineco___ &rarr; Altering Cave, Route 118
+- ___Houndour___ &rarr; Altering Cave
+- ___Teddiursa___ &rarr; Altering Cave 
+- ___Stantler___ &rarr; Altering Cave
+- ___Wailmer___ &rarr; Good Rod in Route 103, Route 110; Super Rod in Route 103, Route 110
+- ___Kecleon___ &rarr; Route 118
+- ___Shinx___ &rarr; Route 118
+- ___Espurr___ &rarr; Route 118
+- ___Horsea___ &rarr; Surfing in Abandoned Ship
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
+- ______ &rarr; 
 - ______ &rarr; 
 - ______ &rarr; 
 - ______ &rarr; 
 
 # After Feather Badge
+- ___Finneon___ &rarr; Surfing in Route 124; Good Rod in Route 124; Super Rod in Route 124
+- ___Alomomola___ &rarr; Surfing in Route 124; Super Rod in Route 124
 - ______ &rarr; 
 - ______ &rarr; 
 - ______ &rarr; 
-
+- ______ &rarr; 
 
 # After Mind Badge
 - ______ &rarr; 
