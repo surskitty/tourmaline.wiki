@@ -84,7 +84,7 @@ All appearance rates are at least 5%.
 - ___Plusle___ &rarr; Route 110
 - ___Minun___ &rarr; Route 110
 - ___Magnemite___ &rarr; Route 110, New Mauville
-- ___Pachirisu___ &rarr; Route 110
+- ___Pachirisu___ &rarr; Route 110, New Mauville
 - ___Oddish___ &rarr; Route 110
 - ___Budew___ &rarr; 
 - ___Volbeat___ &rarr; 
@@ -134,15 +134,21 @@ All appearance rates are at least 5%.
 - ___Lunatone___ &rarr; Meteor Falls
 - ___Solrock___ &rarr; Meteor Falls
 - ___Druddigon___ &rarr; Meteor Falls
-- ______ &rarr; 
+- ___Bagon___ &rarr; Meteor Falls
 
 # After Balance Badge
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
-- ______ &rarr; 
+- ___Igglybuff___ &rarr; Route 115
+- ___Audino___ &rarr; Route 115
+- ___Voltorb___ &rarr; New Mauville
+- ___Rotom___ &rarr; New Mauville
+- ___Pichu___ &rarr; New Mauville
+- ___Wailmer___ &rarr; Good Rod in Dewford Town
+- ___Frillish___ &rarr; Surfing in Dewford Town; Good Rod in Dewford Town
+- ___Skrelp___ &rarr; Good Rod in Dewford Town
+- ___Barboach___ &rarr; Good Rod in
+- ___Corphish___ &rarr; Good Rod in
+- ___Carvanha___ &rarr; Good Rod in Route 118, Route 119
+- ___Clauncher___ &rarr; Surfing in Dewford Town
 - ______ &rarr; 
 - ______ &rarr; 
 - ______ &rarr; 
