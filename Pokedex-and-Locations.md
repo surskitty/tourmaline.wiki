@@ -27,9 +27,9 @@ All appearance rates are at least 5%.
 - ___Noibat___ → Rusturf Tunnel
 - ___Phantump___ → Route 123, Petalburg Woods
 - ___Pidgey___ → Route 109, Route 115, Route 116, Petalburg Woods
-- ___Pincurchin___ → Route 104, Route 109
+- ___Pincurchin___ → Route 104, Route 109, Seafloor Cavern
 - ___Poochyena___ → Route 101, Route 102, Route 103, Route 117, Route 120, Petalburg Woods
-- ___Pyukumuku___ → Route 104, Route 109
+- ___Pyukumuku___ → Route 104, Route 109, Seafloor Cavern
 - ___Ralts___ → Route 102
 - ___Sandygast___ → Route 104, Route 109, Route 113
 - ___Seedot___ → Route 102, Route 114, Route 120
