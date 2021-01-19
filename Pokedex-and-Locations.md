@@ -97,7 +97,7 @@ All appearance rates are at least 5%.
 
 # After Dynamo Badge
 - ___Aipom___ → Route 112, Route 118, Altering Cave
-- ___Diglett___ → Fiery Path
+- ___Diglett___ → Fiery Path, Magma Hideout
 - ___Doduo___ → Route 112
 - ___Farfetch'd___ → Route 112
 - ___Grimer___ → Fiery Path
