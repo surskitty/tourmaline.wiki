@@ -62,18 +62,18 @@ All appearance rates are at least 5%.
 - ___Deino___ → Granite Cave, Meteor Falls
 - ___Dwebble___ → Granite Cave; Rock Smash in Granite Cave, Route 111
 - ___Ferroseed___ → Granite Cave, Jagged Pass
-- ___Geodude___ → Granite Cave, Jagged Pass; Rock Smash in Granite Cave, Route 111, Route 114
+- ___Geodude___ → Granite Cave, Jagged Pass, Magma Hideout; Rock Smash in Granite Cave, Route 111, Route 114
 - ___Goldeen___ → Old Rod in Route 102; Good Rod in Route 102; Super Rod in Route 102; Surfing in Route 102, Route 117
 - ___Machop___ → Route 112, Granite Cave, Jagged Pass
 - ___Magikarp___ → Old Rod in every body of water.
 - ___Makuhita___ → Granite Cave
-- ___Mawile___ → Granite Cave
+- ___Mawile___ → Granite Cave, Sky Pillar
 - ___Nosepass___ → Granite Cave; Rock Smash in Granite Cave
 - ___Onix___ → Granite Cave 1F
 - ___Roggenrola___ → Granite Cave; Rock Smash in Route 111
-- ___Sableye___ → Granite Cave
+- ___Sableye___ → Granite Cave, Sky Pillar
 - ___Tentacool___ → Old Rod in Route 103, Route 106; Good Rod in Route 103, Route 106; Super Rod in Route 103; Surfing in Route 103, Route 106
-- ___Timburr___ → Granite Cave
+- ___Timburr___ → Granite Cave, Victory Road
 - ___Woobat___ → Granite Cave 1F, Jagged Pass
 - ___Zubat___ → Altering Cave, Granite Cave, Meteor Falls
 
@@ -92,7 +92,7 @@ All appearance rates are at least 5%.
 - ___Pachirisu___ → Route 110, New Mauville
 - ___Plusle___ → Route 110
 - ___Riolu___ → Route 117, Mirage Island
-- ___Trubbish___ → Route 110, Jagged Pass
+- ___Trubbish___ → Route 110, Jagged Pass, Magma Hideout
 - ___Volbeat___ → Route 117
 
 # After Dynamo Badge
@@ -103,7 +103,7 @@ All appearance rates are at least 5%.
 - ___Grimer___ → Fiery Path
 - ___Koffing___ → Fiery Path
 - ___Magby___ → Fiery Path
-- ___Meditite___ → Route 112, Mt Pyre Exterior, Mt Pyre Summit
+- ___Meditite___ → Route 112, Mt Pyre Exterior, Mt Pyre Summit, Victory Road
 - ___Murkrow___ → Route 112
 - ___Numel___ → Route 112
 - ___Ponyta___ → Route 112
@@ -111,22 +111,22 @@ All appearance rates are at least 5%.
 - ___Sandile___ → Route 111; Rock Smash in Route 111
 - ___Sandshrew___ → Route 111
 - ___Slugma___ → Route 113, Fiery Path
-- ___Torkoal___ → Fiery Path
+- ___Torkoal___ → Fiery Path, Magma Hideout
 - ___Trapinch___ → Route 111, Route 113; Rock Smash in Route 111
 - ___Tyrogue___ → Route 112
 - ___Togepi___ &rarr; Lavaridge Town egg, Mirage Island
 
 # After Heat Badge
-- ___Anorith___ → Route 111, Desert Underpass
+- ___Anorith___ → Mirage Tower, Desert Underpass
 - ___Bagon___ → Meteor Falls
-- ___Baltoy___ → Route 111
+- ___Baltoy___ → Route 111, Sky Pillar
 - ___Cacnea___ → Route 111
-- ___Darumaka___ → Route 111
+- ___Darumaka___ → Route 111, Mirage Tower
 - ___Druddigon___ → Meteor Falls
 - ___Gible___ → Route 111
-- ___Golett___ → Route 111
+- ___Golett___ → Route 111, Mirage Tower
 - ___Hippopotas___ → Route 111
-- ___Lileep___ → Route 111, Desert Underpass
+- ___Lileep___ → Mirage Tower, Desert Underpass
 - ___Lunatone___ → Meteor Falls
 - ___Minior___ → Meteor Falls; Rock Smash in Route 114
 - ___Misdreavus___ → Route 114, Mt Pyre
@@ -136,7 +136,7 @@ All appearance rates are at least 5%.
 - ___Solrock___ → Meteor Falls
 - ___Spinda___ → Route 113
 - ___Spoink___ → Jagged Pass
-- ___Swablu___ → Route 114, Route 115
+- ___Swablu___ → Route 114, Route 115, Sky Pillar
 - ___Zangoose___ → Route 114
 
 # After Balance Badge
@@ -160,41 +160,41 @@ All appearance rates are at least 5%.
 - ___Skrelp___ &rarr; Surfing in Route 106, Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104, Route 106, Route 107, Route 108
 - ___Stantler___ &rarr; Altering Cave
 - ___Teddiursa___ &rarr; Altering Cave
-- ___Tropius___ &rarr; Route 119
+- ___Tropius___ &rarr; Route 119, Sky Pillar
 - ___Voltorb___ &rarr; New Mauville
 - ___Wailmer___ &rarr; Good Rod in Route 105, Route 108, Route 124, Dewford Town; Super Rod in Route 105, Route 108, Route 124, Dewford Town
 
 # After Feather Badge
-- ___Alomomola___ &rarr; Surfing in Route 124; Super Rod in Route 124
+- ___Alomomola___ &rarr; Surfing in Route 124, Pacifidlog Town; Super Rod in Route 124
+- ___Beldum___ &rarr; Safari Zone, Sky Pillar 5F
 - ___Bronzor___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
 - ___Chingling___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
-- ___Corsola___ &rarr;
+- ___Corsola___ &rarr; Surfing in Pacifidlog Town; Good Rod in Pacifidlog Town; Super Rod in Route 128, Evergrande City, Pacifidlog Town
 - ___Cubone___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
 - ___Duskull___ &rarr; Route 121, Mt Pyre
 - ___Elgyem___ &rarr; Route 121, Mt Pyre
 - ___Finneon___ &rarr; Surfing in Route 124; Good Rod in Route 124; Super Rod in Route 124
 - ___Girafarig___ &rarr;  Safari Zone
 - ___Heracross___ &rarr; Safari Zone
-- ___Luvdisc___ &rarr;
-- ___Natu___ &rarr; Safari Zone
-- ___Phanpy___ &rarr; Safari Zone
+- ___Luvdisc___ &rarr; Good Rod in Evergrande City; Super Rod in Route 128, Evergrande City
+- ___Natu___ &rarr; Safari Zone, Sky Pillar
+- ___Phanpy___ &rarr; Safari Zone, Victory Road
 - ___Pinsir___ &rarr; Safari Zone
-- ___Psyduck___ &rarr; Safari Zone
-- ___Rhyhorn___ &rarr; Safari Zone
-- ___Shuppet___ &rarr; Route 121, Mt Pyre; Surfing in Route 122
+- ___Psyduck___ &rarr; Safari Zone; Surfing in Victory Road
+- ___Rhyhorn___ &rarr; Safari Zone, Victory Road
+- ___Shuppet___ &rarr; Route 121, Mt Pyre, Sky Pillar; Surfing in Route 122
 - ___Slowpoke___ &rarr; Surfing in Route 121
 - ___Snorunt___ &rarr; Shoal Cave
 - ___Spheal___ &rarr; Shoal Cave
-- ___Swinub___ &rarr;
+- ___Swinub___ &rarr; Shoal Cave
 - ___Vanillite___ &rarr; Shoal Cave
 - ___Vulpix___ &rarr; Mt Pyre Exterior, Mt Pyre Summit
 - ___Wynaut___ &rarr; Safari Zone, Mirage Island
 
 # After Mind Badge
-- ___Beldum___ &rarr; 
-- ___Chinchou___ &rarr; 
-- ___Clamperl___ &rarr; 
-- ___Relicanth___ &rarr; 
+- ___Chinchou___ &rarr; Diving
+- ___Clamperl___ &rarr; Diving
+- ___Relicanth___ &rarr; Diving
 
 # Misc
 - ___Regirock___ &rarr; As canon.
@@ -204,7 +204,7 @@ All appearance rates are at least 5%.
 - ___Latias___ and ___Latios___ &rarr; As canon.
 - ___Kyogre___ &rarr; As canon.
 - ___Groudon___ &rarr; As canon.
-- ___Rayquaza___ &rarr; As canon.
+- ___Rayquaza___ &rarr; Sky Pillar
 - ___Ho-oh___ &rarr; 
 - ___Lugia___ &rarr; 
 - ___Jirachi___ &rarr; 
