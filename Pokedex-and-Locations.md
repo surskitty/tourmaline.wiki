@@ -121,7 +121,7 @@ All appearance rates are at least 5%.
 - ___Bagon___ → Meteor Falls
 - ___Baltoy___ → Route 111, Sky Pillar
 - ___Cacnea___ → Route 111
-- ___Darumaka___ → Route 111, Mirage Tower
+- ___Darumaka___ → Route 111, Mirage Tower; Trade for Tropius in Fortree City
 - ___Druddigon___ → Meteor Falls
 - ___Gible___ → Route 111
 - ___Golett___ → Route 111, Mirage Tower
