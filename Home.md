@@ -16,3 +16,4 @@ Tourmaline takes significant advantage of [RH Hideout](https://github.com/rh-hid
 - If your Pok&eacute;mon has the wrong ability, that can be fixed later. This includes hidden abilities.
 - Look for Feebas under the bridge.
 - Glaceon is the only ice type available until Shoal Cave. Hoenn is warm.
+- The Ability Capsule is on sale in Slateport City.
