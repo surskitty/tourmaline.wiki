@@ -180,10 +180,10 @@ All appearance rates are at least 5%.
 - ___Natu___ &rarr; Safari Zone, Sky Pillar
 - ___Phanpy___ &rarr; Safari Zone, Victory Road
 - ___Pinsir___ &rarr; Safari Zone
-- ___Psyduck___ &rarr; Safari Zone; Surfing in Victory Road
+- ___Psyduck___ &rarr; Surfing in Safari Zone, Victory Road
 - ___Rhyhorn___ &rarr; Safari Zone, Victory Road
 - ___Shuppet___ &rarr; Route 121, Mt Pyre, Sky Pillar; Surfing in Route 122
-- ___Slowpoke___ &rarr; Surfing in Route 121
+- ___Slowpoke___ &rarr; Surfing in Route 121, Safari Zone
 - ___Snorunt___ &rarr; Shoal Cave
 - ___Spheal___ &rarr; Shoal Cave
 - ___Swinub___ &rarr; Shoal Cave
