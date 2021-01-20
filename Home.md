@@ -17,3 +17,4 @@ Tourmaline takes significant advantage of [RH Hideout](https://github.com/rh-hid
 - If your Pok&eacute;mon has the wrong ability, you can buy Ability Capsules and Ability Patches in Slateport City.
 - Look for Feebas under the bridge.
 - Glaceon is the only ice type available until Shoal Cave. Hoenn is warm.
+- Mirage Island is accessible when (ROT13) gur pheerag ubhe vf cevzr.
