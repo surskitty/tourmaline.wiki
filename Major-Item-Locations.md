@@ -16,7 +16,8 @@ This page contains spoilers for things you should not have difficulty finding th
 - _Protective Pads_ - Trick House Puzzle 6
 
 ## Power-Up Items
-- _Ability Capsule_ - Pickup at level 91+ 
+- _Ability Capsule_ - Pickup at level 91+, sold in Slateport City vitamin mart
+- _Ability Patch_ - Sold in Slateport City vitamin mart
 - _Dawn Stone_ - Pickup at levels 1-20, 41-60
 - _Dusk Stone_ - Pickup at levels 21-40, 61-80
 - _Fire Stone_ - Granite Cave, from Steven 
