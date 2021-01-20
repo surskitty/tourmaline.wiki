@@ -10,10 +10,10 @@ Tourmaline takes significant advantage of [RH Hideout](https://github.com/rh-hid
 - [Pokedex and Locations](https://github.com/surskitty/tourmaline/wiki/Pokedex-and-Locations)
 
 ## General Tips
-- All Pok&eacute;mon Centers contain a move reminder. Please take advantage of this. Many moves that are bad or useless in single battles are very good in doubles.
+- DO NOT TRAVEL WITH ONLY ONE POKEMON ABLE TO BATTLE IN YOUR PARTY. Please return to the Pokemon Center and heal up, or use Revives. This can under certain conditions crash your game. The gen 3 engine can't handle 1v2 battles and this has not been fixed yet.
+- All Pok&eacute;mon Centers contain a move reminder. This includes the Oldale Town one immediately after getting your Eevee.
 - Many trainers use hold items. Steal them.
 - The Flying Taxi has a cabbie in most major cities.
-- If your Pok&eacute;mon has the wrong ability, that can be fixed later. This includes hidden abilities.
+- If your Pok&eacute;mon has the wrong ability, you can buy Ability Capsules and Ability Patches in Slateport City.
 - Look for Feebas under the bridge.
 - Glaceon is the only ice type available until Shoal Cave. Hoenn is warm.
-- The Ability Capsule is on sale in Slateport City.
