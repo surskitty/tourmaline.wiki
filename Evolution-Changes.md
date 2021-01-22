@@ -6,6 +6,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Deino__ and __Jangmo-o__ now match Bagon at evolving at levels 30 and 50.
 - __Gothita__ and __Solosis__ evolve at levels 20 and 36.
 - __Klink__ evolves into __Klang__ at level 25, and into __Klinklang__ at level 40.
+- __Noibat__ evolves into __Noivern__ at level 36.
 - __Vanillite__ now matches __Spheal:__ __Vanillish__ at 32, and __Vanilluxe__ at 44.
 ---
 - __Boldore &rarr; Gigalith__ - Level 38 _or_ level up with Sandstorm
