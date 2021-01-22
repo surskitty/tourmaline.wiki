@@ -3,6 +3,11 @@ All Pok&eacute;mon within the dex are obtainable through single player. All Pok&
 Megas can trivialise large parts of the game.  It is up to you to mega evolve or not mega evolve as you see fit.
 
 ## Regular Evolutions
+- __Deino__ and __Jangmo-o__ now match Bagon at evolving at levels 30 and 50.
+- __Gothita__ and __Solosis__ evolve at levels 20 and 36.
+- __Klink__ evolves into __Klang__ at level 25, and into __Klinklang__ at level 40.
+- __Vanillite__ now matches __Spheal:__ __Vanillish__ at 32, and __Vanilluxe__ at 44.
+---
 - __Boldore &rarr; Gigalith__ - Level 38 _or_ level up with Sandstorm
 - __Clamperl &rarr; Gorebyss__ - Shiny Stone
 - __Clamperl &rarr; Huntail__ - Dusk Stone
