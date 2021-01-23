@@ -70,8 +70,11 @@ All appearance rates are at least 5%.
 - ___Mawile___ → Granite Cave, Sky Pillar
 - ___Nosepass___ → Granite Cave; Rock Smash in Granite Cave
 - ___Onix___ → Granite Cave 1F
+- ___Pineco___ &rarr; Altering Cave, Route 118
 - ___Roggenrola___ → Granite Cave; Rock Smash in Route 111
 - ___Sableye___ → Granite Cave, Sky Pillar
+- ___Stantler___ &rarr; Altering Cave
+- ___Teddiursa___ &rarr; Altering Cave
 - ___Tentacool___ → Old Rod in Route 103, Route 106; Good Rod in Route 103, Route 106; Super Rod in Route 103; Surfing in Route 103, Route 106
 - ___Timburr___ → Granite Cave, Victory Road
 - ___Woobat___ → Granite Cave 1F, Jagged Pass
@@ -154,12 +157,9 @@ All appearance rates are at least 5%.
 - ___Igglybuff___ &rarr; Route 115
 - ___Kecleon___ &rarr; Route 118, Route 119, Route 120, Route 121
 - ___Pichu___ &rarr; New Mauville
-- ___Pineco___ &rarr; Altering Cave, Route 118
 - ___Rotom___ &rarr; New Mauville
 - ___Shinx___ &rarr; Route 118, Route 119
 - ___Skrelp___ &rarr; Surfing in Route 106, Route 118, Abandoned Ship; Good Rod in Dewford Town; Super Rod in Route 104, Route 106, Route 107, Route 108
-- ___Stantler___ &rarr; Altering Cave
-- ___Teddiursa___ &rarr; Altering Cave
 - ___Tropius___ &rarr; Route 119, Sky Pillar
 - ___Voltorb___ &rarr; New Mauville
 - ___Wailmer___ &rarr; Good Rod in Route 105, Route 108, Route 124, Dewford Town; Super Rod in Route 105, Route 108, Route 124, Dewford Town
