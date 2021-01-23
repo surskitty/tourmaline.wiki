@@ -147,7 +147,7 @@ All appearance rates are at least 5%.
 - ___Clauncher___ &rarr; Surfing in Route 105, Dewford Town; Super Rod in Route 105, Route 107, Route 108, Dewford Town
 - ___Corphish___ &rarr; Good Rod in Route 102; Super Rod in Route 102
 - ___Espurr___ &rarr; Route 118, Route 119
-- ___Feebas___ &rarr; Fishing under the Weather Institute Bridge; Fishing next to the rock at the south of Route 119; Super Rod in Route 119
+- ___Feebas___ &rarr; [Supposed to follow ORAS rules](https://www.serebii.net/games/feebas.shtml); 5% Good Rod in Route 119; 5% Super Rod in Route 119
 - ___Frillish___ &rarr; Surfing in Route 104, Route 105, Route 122, Route 124, Dewford Town; Good Rod in Route 104, Dewford Town; Super Rod in Route 108
 - ___Horsea___ &rarr; Surfing in Abandoned Ship; Super Rod in Route 132, 133, 134
 - ___Houndour___ &rarr; Altering Cave
