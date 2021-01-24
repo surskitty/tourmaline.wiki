@@ -14,6 +14,7 @@ This page contains spoilers for things you should not have difficulty finding th
 - _Lucky Egg_ - Devon Corporation 3F, from Mr Stone, after delivering the Letter
 - _Power_ set - Devon Corporation 3F, from Mr Stone, after delivering the Letter
 - _Protective Pads_ - Trick House Puzzle 6
+- _Wide Lens_ - Invisible Kecleon
 
 ## Power-Up Items
 - _Ability Capsule_ - Pickup at level 91+, sold in Slateport City vitamin mart
