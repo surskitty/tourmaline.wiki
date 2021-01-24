@@ -34,13 +34,13 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Slowpoke &rarr; Slowking__ - Level up with Zen Headbutt
 
 ## Mega Evolutions
-- __Absol__ - _Taunt_
+- __Absol__ - _Knock Off_
 - __Aggron__ - _Autotomize_
 - __Alakazam__ - _Psyshock_
 - __Altaria__ - _Moonblast_
 - __Ampharos__ - _Dragon Pulse_
 - __Audino__ - _Life Dew_
-- __Banette__ - _Hex_
+- __Banette__ - _Shadow Sneak_
 - __Beedrill__ - _Fell Stinger_
 - __Blaziken__ - _Blaze Kick_
 - __Camerupt__ - _Eruption_
@@ -50,7 +50,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Glalie__ - _Crunch_
 - __Gyarados__ - _Dragon Dance_
 - __Heracross__ - _Megahorn_
-- __Houndoom__ - _Foul Play_
+- __Houndoom__ - _Nasty Plot_
 - __Latias__ - _Mist Ball_
 - __Latios__ - _Luster Purge_
 - __Lopunny__ - _Bounce_
