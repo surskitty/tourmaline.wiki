@@ -29,6 +29,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Magneton &rarr; Magnezone__ - Thunder Stone
 - __Onix &rarr; Steelix__ - Level up with Iron Tail 
 - __Pikachu &rarr; Alolan Raichu__ - Dawn Stone
+- __Phantump &rarr; Trevanant__ - Dusk Stone
 - __Rhydon &rarr; Rhyperior__ - Level up with Bulldoze
 - __Seadra &rarr; Kingdra__ - Level up with Dragon Pulse
 - __Slowpoke &rarr; Slowking__ - Level up with Zen Headbutt
