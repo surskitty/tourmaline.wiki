@@ -47,7 +47,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Camerupt__ - _Eruption_
 - __Gallade__ - _Psycho Cut_
 - __Garchomp__ - _Dual Chop_
-- __Gardevoir__ - _Moonblast_
+- __Gardevoir__ - _Hyper Voice_
 - __Glalie__ - _Crunch_
 - __Gyarados__ - _Dragon Dance_
 - __Heracross__ - _Megahorn_
