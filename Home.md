@@ -20,6 +20,11 @@ Tourmaline takes significant advantage of [RH Hideout](https://github.com/rh-hid
 - Glaceon is the only ice type available until Shoal Cave. Hoenn is warm.
 - Mirage Island is accessible when (ROT13) gur pheerag ubhe vf cevzr.
 
+## Known Issues
+- The egg move tutor doesn't actually work at the moment.
+- Pincurchin is lacking some images.
+- Graphical errors in Surge abilities.
+
 ## Nuzlocke Tips
 - Those Ability Capsules and Ability Patches?  _Use them._
 - Do the Trick House before challenging the Petalburg Gym. You need the TM. Use that TM. Norman's team is pretty nasty.
