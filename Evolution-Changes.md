@@ -66,7 +66,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Steelix__ - _Crunch_
 - __Sableye__ - _Foul Play_
 - __Salamence__ - _Fly_
-- __Sceptile__ - _Dual Chop_
+- __Sceptile__ - _Dragon Pulse_
 - __Sharpedo__ - _Aqua Jet_
 - __Slowbro__ - _Slack Off_
 - __Swampert__ - _Muddy Water_
