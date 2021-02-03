@@ -38,7 +38,7 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Absol__ - _Sucker Punch_
 - __Aggron__ - _Autotomize_
 - __Alakazam__ - _Psyshock_
-- __Altaria__ - _Moonblast_
+- __Altaria__ - _Dragon Pulse_
 - __Ampharos__ - _Dragon Pulse_
 - __Audino__ - _Life Dew_
 - __Banette__ - _Shadow Sneak_
