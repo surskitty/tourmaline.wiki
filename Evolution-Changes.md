@@ -1,4 +1,4 @@
-All Pok&eacute;mon within the dex are obtainable through single player. All Pok&eacute;mon with mega evolutions can be evolved if they know the correct move, a la Rayquaza, instead of requiring a mega stone.  You do still need a Mega Ring, however.
+All Pok&eacute;mon within the dex are obtainable through single player. All Pok&eacute;mon with mega evolutions can be evolved if they're holding a Mega Stone.  There are only three types of Mega Stone: Mega Stone, Mega Stone X, and Mega Stone Y.
 
 Megas can trivialise large parts of the game.  It is up to you to mega evolve or not mega evolve as you see fit.
 
@@ -33,40 +33,3 @@ Megas can trivialise large parts of the game.  It is up to you to mega evolve or
 - __Rhydon &rarr; Rhyperior__ - Level up with Bulldoze
 - __Seadra &rarr; Kingdra__ - Level up with Dragon Pulse
 - __Slowpoke &rarr; Slowking__ - Level up with Zen Headbutt
-
-## Mega Evolutions
-- __Absol__ - _Sucker Punch_
-- __Aggron__ - _Heavy Slam_
-- __Alakazam__ - _Psyshock_
-- __Altaria__ - _Dragon Pulse_
-- __Ampharos__ - _Dragon Pulse_
-- __Audino__ - _Life Dew_
-- __Banette__ - _Shadow Sneak_
-- __Beedrill__ - _Fell Stinger_
-- __Blaziken__ - _Blaze Kick_
-- __Camerupt__ - _Eruption_
-- __Gallade__ - _Psycho Cut_
-- __Garchomp__ - _Dual Chop_
-- __Gardevoir__ - _Hyper Voice_
-- __Glalie__ - _Crunch_
-- __Gyarados__ - _Dragon Dance_
-- __Heracross__ - _Megahorn_
-- __Houndoom__ - _Nasty Plot_
-- __Latias__ - _Mist Ball_
-- __Latios__ - _Luster Purge_
-- __Lopunny__ - _Bounce_
-- __Lucario__ - _Aura Sphere_
-- __Manectric__ - _Discharge_
-- __Mawile__ - _Play Rough_
-- __Medicham__ - _Zen Headbutt_
-- __Metagross__ - _Meteor Mash_
-- __Pidgeot__ - _Hurricane_
-- __Pinsir__ - _Storm Throw_
-- __Rayquaza__ - _Dragon Ascent_
-- __Steelix__ - _Crunch_
-- __Sableye__ - _Foul Play_
-- __Salamence__ - _Fly_
-- __Sceptile__ - _Dragon Pulse_
-- __Sharpedo__ - _Aqua Jet_
-- __Slowbro__ - _Slack Off_
-- __Swampert__ - _Muddy Water_
